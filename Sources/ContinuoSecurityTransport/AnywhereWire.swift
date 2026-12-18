@@ -24,6 +24,7 @@ public enum AnywhereLabel: String, Sendable, CaseIterable {
     case webSocket = "continuo-anywhere-ws-v1"
     case turn = "continuo-anywhere-turn-v1"
     case status = "continuo-anywhere-status-v1"
+    case devices = "continuo-anywhere-devices-v1"
 }
 
 public enum AnywhereWireError: Error, Equatable, Sendable {
